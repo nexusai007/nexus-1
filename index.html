@@ -124,7 +124,7 @@
     color: var(--text-light);
   }
   
-  .logo-mark { display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 8px; color: #07111d; font-weight: 900; font-size: 1.4rem; background: linear-gradient(135deg, var(--accent-blue), var(--accent-cyan)); }
+  .logo-image { display: block; width: 40px; height: 40px; border-radius: 8px; flex: 0 0 40px; }
   .menu-toggle { display: none; border: 1px solid var(--border-color); border-radius: 6px; background: var(--card-bg); color: var(--text-light); padding: .55rem .8rem; font: inherit; cursor: pointer; }
   
   nav ul {
@@ -337,7 +337,7 @@
 
   <header>
     <a href="#nexus" class="logo-container">
-      <span class="logo-mark" aria-hidden="true">N</span>
+      <img class="logo-image" src="/favicon.svg" alt="" width="40" height="40">
       <span>NEXUS LAYER AI</span>
     </a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
