@@ -67,7 +67,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 header{position:sticky;top:0;z-index:100;background:rgba(10,14,23,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .nav{max-width:1160px;margin:auto;padding:14px 24px;display:flex;justify-content:space-between;align-items:center;gap:20px}
 .brand{display:flex;gap:12px;align-items:center;color:var(--text);font-weight:800;letter-spacing:.06em;text-decoration:none}
-.mark{display:grid;place-items:center;width:38px;height:38px;border-radius:8px;background:linear-gradient(135deg,var(--cyan),var(--blue));color:#07111d;font-size:22px}
+.mark { display:block; width:48px; height:40px; object-fit:contain; background:#0a0e17; border-radius:5px; flex:0 0 auto; }
 nav{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
 nav a{font-size:14px;color:var(--muted);text-decoration:none}
 nav a:hover{color:var(--cyan)}
@@ -165,7 +165,7 @@ footer .foot{max-width:1120px;margin:auto;display:flex;justify-content:space-bet
 <body>
 <a class="skip" href="#main">Skip to main content</a>
 <header><div class="nav">
-<a class="brand" href="/"><span class="mark" aria-hidden="true">N</span><span>NEXUS LAYER AI</span></a>
+<a class="brand" href="/"><img class="mark" alt="Nexus Layer AI logo" src="/assets/nexuslayer-logo.jpg"><span>NEXUS LAYER AI</span></a>
 <nav aria-label="Primary navigation">
 <a href="/#infrastructure">Protocol</a>
 <a href="/#datachain">DataChain</a>
